@@ -4,7 +4,7 @@ Smart Agro AI is an MVP agriculture decision-support platform in active developm
 
 The current repository is suitable as a public open-source baseline, but it is not production-ready. Some screens are real MVP flows, while others are static demo views intended to show the planned platform direction.
 
-## Current Status
+## Current Status.
 
 | Area | Status |
 | --- | --- |
